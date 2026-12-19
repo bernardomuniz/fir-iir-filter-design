@@ -2,8 +2,6 @@
 
 Design and comparison of digital band-pass filters to isolate three close tones (**750, 850 and 900 Hz**) from a signal sampled at **8 kHz**. Each tone was isolated with **7 different filters**, 4 FIR and 3 IIR, designed in MATLAB's Filter Designer (fdatool) and tested in MATLAB.
 
-Final project of the **Digital Signal Processing** course of the Telecommunications Engineering program at IFSC São José.
-
 ## The problem
 
 The input is the sum of three sinusoids only 50 to 100 Hz apart:
