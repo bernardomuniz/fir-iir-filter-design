@@ -1,0 +1,5 @@
+# The report is documentation, not source code
+report/** linguist-documentation
+*.pdf binary
+*.png binary
+*.jpg binary

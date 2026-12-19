@@ -1,0 +1,9 @@
+# MATLAB
+*.asv
+*.m~
+slprj/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
